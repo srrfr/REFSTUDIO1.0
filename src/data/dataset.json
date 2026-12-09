@@ -603,20 +603,20 @@
         {
           "nome": "MANFREDINI MATTIA",
           "ruolo": "Dirigenti",
-          "sanzione": "INIBIZIONE A TEMPO OPPURE SQUALIFICA A GARE: FINO AL 19/11/2026",
-          "motivo": "profferendo altresì ripetute frasi ingiuriose nei confronti della terna arbitrale. Il Manfredini veniva riconosciuto personalmente dal Direttore di gara, su richiesta dello stesso veniva allontanato, dalla tribuna reiterava tale comportamento.",
-          "comunicato": "CU n. 38",
-          "competizione": "CAMPIONATO ECCELLENZA",
-          "urlComunicato": "https://figccrer.it/files/announcements/2026/7724/cu38.pdf"
-        },
-        {
-          "nome": "MANFREDINI MATTIA",
-          "ruolo": "Dirigenti",
           "sanzione": "INIBIZIONE A TEMPO OPPURE SQUALIFICA A GARE: FINO AL 7/10/2026",
           "motivo": "Per proteste nei confronti del direttore di gara.",
           "comunicato": "CU n. 34",
           "competizione": "CAMPIONATO ECCELLENZA",
           "urlComunicato": "https://figccrer.it/files/announcements/2026/7698/cu34.pdf"
+        },
+        {
+          "nome": "MANFREDINI MATTIA",
+          "ruolo": "Dirigenti",
+          "sanzione": "INIBIZIONE A TEMPO OPPURE SQUALIFICA A GARE: FINO AL 19/11/2026",
+          "motivo": "profferendo altresì ripetute frasi ingiuriose nei confronti della terna arbitrale. Il Manfredini veniva riconosciuto personalmente dal Direttore di gara, su richiesta dello stesso veniva allontanato, dalla tribuna reiterava tale comportamento.",
+          "comunicato": "CU n. 38",
+          "competizione": "CAMPIONATO ECCELLENZA",
+          "urlComunicato": "https://figccrer.it/files/announcements/2026/7724/cu38.pdf"
         }
       ]
     },
@@ -686,15 +686,6 @@
       "updatedAt": "2026-12-02T10:32:28.525Z",
       "staffSanctions": [
         {
-          "nome": "D ANGELI SALVATORE",
-          "ruolo": "Dirigenti",
-          "sanzione": "INIBIZIONE A TEMPO OPPURE SQUALIFICA A GARE: FINO AL 28/10/2026",
-          "motivo": "Per gravi proteste nei confronti dell'Arbitro.",
-          "comunicato": "CU n. 43",
-          "competizione": "CAMPIONATO ECCELLENZA",
-          "urlComunicato": "https://figccrer.it/files/announcements/2026/7750/cu43.pdf"
-        },
-        {
           "nome": "LASAGNI OSCAR",
           "ruolo": "Allenatori",
           "sanzione": "SQUALIFICA FINO AL 7/10/2026",
@@ -702,6 +693,15 @@
           "comunicato": "CU n. 26",
           "competizione": "CAMPIONATO ECCELLENZA",
           "urlComunicato": "https://figccrer.it/files/announcements/2026/7613/cu26.pdf"
+        },
+        {
+          "nome": "D ANGELI SALVATORE",
+          "ruolo": "Dirigenti",
+          "sanzione": "INIBIZIONE A TEMPO OPPURE SQUALIFICA A GARE: FINO AL 28/10/2026",
+          "motivo": "Per gravi proteste nei confronti dell'Arbitro.",
+          "comunicato": "CU n. 43",
+          "competizione": "CAMPIONATO ECCELLENZA",
+          "urlComunicato": "https://figccrer.it/files/announcements/2026/7750/cu43.pdf"
         }
       ]
     },
@@ -847,15 +847,6 @@
       "updatedAt": "2026-12-02T10:32:28.525Z",
       "staffSanctions": [
         {
-          "nome": "RENZI ALEX",
-          "ruolo": "Dirigenti",
-          "sanzione": "INIBIZIONE A TEMPO OPPURE SQUALIFICA A GARE: FINO AL 18/11/2026",
-          "motivo": "Per comportamento non regolamentare.",
-          "comunicato": "CU n. 63",
-          "competizione": "CAMPIONATO ECCELLENZA",
-          "urlComunicato": "https://figccrer.it/files/announcements/2026/7873/cu63.pdf"
-        },
-        {
           "nome": "MARIANI DAVIDE",
           "ruolo": "Dirigenti",
           "sanzione": "INIBIZIONE A TEMPO OPPURE SQUALIFICA A GARE: FINO AL 11/11/2026",
@@ -863,6 +854,15 @@
           "comunicato": "CU n. 60",
           "competizione": "CAMPIONATO ECCELLENZA",
           "urlComunicato": "https://figccrer.it/files/announcements/2026/7844/cu60.pdf"
+        },
+        {
+          "nome": "RENZI ALEX",
+          "ruolo": "Dirigenti",
+          "sanzione": "INIBIZIONE A TEMPO OPPURE SQUALIFICA A GARE: FINO AL 18/11/2026",
+          "motivo": "Per comportamento non regolamentare.",
+          "comunicato": "CU n. 63",
+          "competizione": "CAMPIONATO ECCELLENZA",
+          "urlComunicato": "https://figccrer.it/files/announcements/2026/7873/cu63.pdf"
         }
       ]
     },
@@ -940,7 +940,17 @@
         "goalDifference": 28
       },
       "updatedAt": "2026-12-02T10:32:28.525Z",
-      "staffSanctions": []
+      "staffSanctions": [
+        {
+          "nome": "GADDA MASSIMO",
+          "ruolo": "Allenatori",
+          "sanzione": "SQUALIFICA FINO AL 23/12/2026",
+          "motivo": "In seguito al goal della Soc. ospitante il Gadda si avvicinava all'assistente nr. 1 dell'arbitro contestando una decisone tecnica. Espulso, il Gadda avvicinava il Direttore di gara appoggiava entrambe le mani sul torace dell'arbitro senza tuttavia arrecare danni fisici. A fine gara entrava indebitamente sul terreno di gioco avvicinava nuovamente l'assistente nt. 1 dell'arbitro reiterando le proteste.",
+          "comunicato": "CU n. 70",
+          "competizione": "CAMPIONATO ECCELLENZA",
+          "urlComunicato": "https://figccrer.it/files/announcements/2026/7934/cu70.pdf"
+        }
+      ]
     },
     {
       "id": "36240",
@@ -1010,20 +1020,20 @@
         {
           "nome": "MELOTTI VITO",
           "ruolo": "Allenatori",
-          "sanzione": "SQUALIFICA FINO AL 25/11/2026",
-          "motivo": "Per gravi proteste nei confronti dell'Arbitro",
-          "comunicato": "CU n. 63",
-          "competizione": "CAMPIONATO ECCELLENZA",
-          "urlComunicato": "https://figccrer.it/files/announcements/2026/7873/cu63.pdf"
-        },
-        {
-          "nome": "MELOTTI VITO",
-          "ruolo": "Allenatori",
           "sanzione": "SQUALIFICA FINO AL 2/11/2026",
           "motivo": "Per proteste nei confronti del direttore di gara.",
           "comunicato": "CU n. 51",
           "competizione": "CAMPIONATO ECCELLENZA",
           "urlComunicato": "https://figccrer.it/files/comunicati/2026/7808/cu51.pdf"
+        },
+        {
+          "nome": "MELOTTI VITO",
+          "ruolo": "Allenatori",
+          "sanzione": "SQUALIFICA FINO AL 25/11/2026",
+          "motivo": "Per gravi proteste nei confronti dell'Arbitro",
+          "comunicato": "CU n. 63",
+          "competizione": "CAMPIONATO ECCELLENZA",
+          "urlComunicato": "https://figccrer.it/files/announcements/2026/7873/cu63.pdf"
         }
       ]
     },
@@ -2946,25 +2956,13 @@
           "urlComunicato": "https://figccrer.it/files/announcements/2026/7873/cu63.pdf",
           "scontata": true,
           "giornateSqualifica": 1,
-          "giornateScontate": 2,
+          "giornateScontate": 3,
           "giornateResidue": 0
         }
       ],
       "customTags": [],
-      "refereeNotes": "[Giudice Sportivo CU n. 51 - Superata]: AMMONIZIONE CON DIFFIDA (IV INFR) | [Giudice Sportivo CU n. 63]: SQUALIFICA PER UNA GARA EFFETTIVA PER RECIDIVITA' IN AMMONIZIONE (V INFR) - Motivo: Euro 200,00 S.AGOSTINO A.S.D. Propri sostenitori introducevano nell'impianto sportivo materiale pirotecnico accendendolo nel proprio settore. Euro 100,00 CAMPAGNOLA Per aver permesso l'accesso a persone non in elenco nel recinto spogliatoi.",
-      "updatedAt": "2026-12-02T10:32:28.527Z",
-      "disciplinaryDetails": {
-        "tipo": "SQUALIFICA",
-        "sanzione": "SQUALIFICA PER UNA GARA EFFETTIVA PER RECIDIVITA' IN AMMONIZIONE (V INFR)",
-        "motivo": "Euro 200,00 S.AGOSTINO A.S.D. Propri sostenitori introducevano nell'impianto sportivo materiale pirotecnico accendendolo nel proprio settore. Euro 100,00 CAMPAGNOLA Per aver permesso l'accesso a persone non in elenco nel recinto spogliatoi.",
-        "comunicato": "CU n. 63",
-        "competizione": "CAMPIONATO ECCELLENZA",
-        "urlComunicato": "https://figccrer.it/files/announcements/2026/7873/cu63.pdf",
-        "scontata": false,
-        "giornateSqualifica": 1,
-        "giornateScontate": 0,
-        "giornateResidue": 1
-      }
+      "refereeNotes": "[Giudice Sportivo CU n. 51 - Superata]: AMMONIZIONE CON DIFFIDA (IV INFR) | [Giudice Sportivo CU n. 63 - Scontata]: SQUALIFICA PER UNA GARA EFFETTIVA PER RECIDIVITA' IN AMMONIZIONE (V INFR) - Motivo: Euro 200,00 S.AGOSTINO A.S.D. Propri sostenitori introducevano nell'impianto sportivo materiale pirotecnico accendendolo nel proprio settore. Euro 100,00 CAMPAGNOLA Per aver permesso l'accesso a persone non in elenco nel recinto spogliatoi.",
+      "updatedAt": "2026-12-02T10:32:28.527Z"
     },
     {
       "id": "8135683",
@@ -4046,22 +4044,24 @@
       "appearances": 10,
       "yellowCards": 1,
       "redCards": 1,
-      "disciplinaryStatus": "SQUALIFICATO",
+      "disciplinaryStatus": "REGOLARE",
       "customTags": [],
-      "refereeNotes": "[Giudice Sportivo CU n. 63]: SQUALIFICA PER TRE GARE EFFETTIVE - Motivo: Sputava ad un calciatore avversario.",
+      "refereeNotes": "[Giudice Sportivo CU n. 63 - Scontata]: SQUALIFICA PER TRE GARE EFFETTIVE - Motivo: Sputava ad un calciatore avversario.",
       "updatedAt": "2026-12-02T10:32:28.527Z",
-      "disciplinaryDetails": {
-        "tipo": "SQUALIFICA",
-        "sanzione": "SQUALIFICA PER TRE GARE EFFETTIVE",
-        "motivo": "Sputava ad un calciatore avversario.",
-        "comunicato": "CU n. 63",
-        "competizione": "CAMPIONATO ECCELLENZA",
-        "urlComunicato": "https://figccrer.it/files/announcements/2026/7873/cu63.pdf",
-        "scontata": false,
-        "giornateSqualifica": 3,
-        "giornateScontate": 2,
-        "giornateResidue": 1
-      }
+      "pastSanctions": [
+        {
+          "tipo": "SQUALIFICA",
+          "sanzione": "SQUALIFICA PER TRE GARE EFFETTIVE",
+          "motivo": "Sputava ad un calciatore avversario.",
+          "comunicato": "CU n. 63",
+          "competizione": "CAMPIONATO ECCELLENZA",
+          "urlComunicato": "https://figccrer.it/files/announcements/2026/7873/cu63.pdf",
+          "scontata": true,
+          "giornateSqualifica": 3,
+          "giornateScontate": 3,
+          "giornateResidue": 0
+        }
+      ]
     },
     {
       "id": "8889693",
@@ -8233,8 +8233,20 @@
       "redCards": 0,
       "disciplinaryStatus": "SQUALIFICATO",
       "customTags": [],
-      "refereeNotes": "",
-      "updatedAt": "2026-12-02T10:32:28.527Z"
+      "refereeNotes": "[Giudice Sportivo CU n. 70]: SQUALIFICA PER DUE GARE EFFETTIVE - Motivo: Espulsione dal campo da parte del Direttore di Gara durante la partita",
+      "updatedAt": "2026-12-02T10:32:28.527Z",
+      "disciplinaryDetails": {
+        "tipo": "SQUALIFICA",
+        "sanzione": "SQUALIFICA PER DUE GARE EFFETTIVE",
+        "motivo": "Espulsione dal campo da parte del Direttore di Gara durante la partita",
+        "comunicato": "CU n. 70",
+        "competizione": "CAMPIONATO ECCELLENZA",
+        "urlComunicato": "https://figccrer.it/files/announcements/2026/7934/cu70.pdf",
+        "scontata": false,
+        "giornateSqualifica": 2,
+        "giornateScontate": 0,
+        "giornateResidue": 2
+      }
     },
     {
       "id": "7301259",
@@ -8254,8 +8266,20 @@
       "redCards": 0,
       "disciplinaryStatus": "SQUALIFICATO",
       "customTags": [],
-      "refereeNotes": "",
-      "updatedAt": "2026-12-02T10:32:28.527Z"
+      "refereeNotes": "[Giudice Sportivo CU n. 70]: SQUALIFICA PER UNA GARA EFFETTIVA PER RECIDIVITA' IN AMMONIZIONE (V INFR) - Motivo: Euro 200,00 S.AGOSTINO A.S.D. Propri sostenitori rivolgevano espressioni ingiuriose nei confronti della terna arbitrale, inoltre al termine della gara persone riconducibili alla Soc. ospitante presenti indebitamente all'interno del recinto spogliatoi reiteravano le offese. Euro 150,00 RIMINI CALCIO SSD ARL Per intemperanze dei propri sostenitori in campo avverso. Euro 100,00 S.AGOSTINO A.S.D. Per aver permesso l'accesso a persone non in elenco nel recinto spogliatoi.",
+      "updatedAt": "2026-12-02T10:32:28.527Z",
+      "disciplinaryDetails": {
+        "tipo": "SQUALIFICA",
+        "sanzione": "SQUALIFICA PER UNA GARA EFFETTIVA PER RECIDIVITA' IN AMMONIZIONE (V INFR)",
+        "motivo": "Euro 200,00 S.AGOSTINO A.S.D. Propri sostenitori rivolgevano espressioni ingiuriose nei confronti della terna arbitrale, inoltre al termine della gara persone riconducibili alla Soc. ospitante presenti indebitamente all'interno del recinto spogliatoi reiteravano le offese. Euro 150,00 RIMINI CALCIO SSD ARL Per intemperanze dei propri sostenitori in campo avverso. Euro 100,00 S.AGOSTINO A.S.D. Per aver permesso l'accesso a persone non in elenco nel recinto spogliatoi.",
+        "comunicato": "CU n. 70",
+        "competizione": "CAMPIONATO ECCELLENZA",
+        "urlComunicato": "https://figccrer.it/files/announcements/2026/7934/cu70.pdf",
+        "scontata": false,
+        "giornateSqualifica": 1,
+        "giornateScontate": 0,
+        "giornateResidue": 1
+      }
     },
     {
       "id": "8016402",
@@ -8462,8 +8486,20 @@
       "redCards": 1,
       "disciplinaryStatus": "SQUALIFICATO",
       "customTags": [],
-      "refereeNotes": "",
-      "updatedAt": "2026-12-02T10:32:28.527Z"
+      "refereeNotes": "[Giudice Sportivo CU n. 70]: SQUALIFICA PER UNA GARA EFFETTIVA - Motivo: Espulsione dal campo da parte del Direttore di Gara durante la partita",
+      "updatedAt": "2026-12-02T10:32:28.527Z",
+      "disciplinaryDetails": {
+        "tipo": "SQUALIFICA",
+        "sanzione": "SQUALIFICA PER UNA GARA EFFETTIVA",
+        "motivo": "Espulsione dal campo da parte del Direttore di Gara durante la partita",
+        "comunicato": "CU n. 70",
+        "competizione": "CAMPIONATO ECCELLENZA",
+        "urlComunicato": "https://figccrer.it/files/announcements/2026/7934/cu70.pdf",
+        "scontata": false,
+        "giornateSqualifica": 1,
+        "giornateScontate": 0,
+        "giornateResidue": 1
+      }
     },
     {
       "id": "7128648",
@@ -8906,8 +8942,20 @@
       "redCards": 1,
       "disciplinaryStatus": "SQUALIFICATO",
       "customTags": [],
-      "refereeNotes": "",
-      "updatedAt": "2026-12-02T10:32:28.527Z"
+      "refereeNotes": "[Giudice Sportivo CU n. 70]: SQUALIFICA PER UNA GARA EFFETTIVA - Motivo: Espulsione dal campo da parte del Direttore di Gara durante la partita",
+      "updatedAt": "2026-12-02T10:32:28.527Z",
+      "disciplinaryDetails": {
+        "tipo": "SQUALIFICA",
+        "sanzione": "SQUALIFICA PER UNA GARA EFFETTIVA",
+        "motivo": "Espulsione dal campo da parte del Direttore di Gara durante la partita",
+        "comunicato": "CU n. 70",
+        "competizione": "CAMPIONATO ECCELLENZA",
+        "urlComunicato": "https://figccrer.it/files/announcements/2026/7934/cu70.pdf",
+        "scontata": false,
+        "giornateSqualifica": 1,
+        "giornateScontate": 0,
+        "giornateResidue": 1
+      }
     },
     {
       "id": "7628620",
@@ -17423,8 +17471,20 @@
       "redCards": 0,
       "disciplinaryStatus": "SQUALIFICATO",
       "customTags": [],
-      "refereeNotes": "",
-      "updatedAt": "2026-12-02T10:32:28.528Z"
+      "refereeNotes": "[Giudice Sportivo CU n. 70]: SQUALIFICA PER UNA GARA EFFETTIVA - Motivo: Espulsione dal campo da parte del Direttore di Gara durante la partita",
+      "updatedAt": "2026-12-02T10:32:28.528Z",
+      "disciplinaryDetails": {
+        "tipo": "SQUALIFICA",
+        "sanzione": "SQUALIFICA PER UNA GARA EFFETTIVA",
+        "motivo": "Espulsione dal campo da parte del Direttore di Gara durante la partita",
+        "comunicato": "CU n. 70",
+        "competizione": "CAMPIONATO ECCELLENZA",
+        "urlComunicato": "https://figccrer.it/files/announcements/2026/7934/cu70.pdf",
+        "scontata": false,
+        "giornateSqualifica": 1,
+        "giornateScontate": 0,
+        "giornateResidue": 1
+      }
     },
     {
       "id": "9730560",
@@ -18605,25 +18665,13 @@
           "urlComunicato": "https://figccrer.it/files/announcements/2026/7873/cu63.pdf",
           "scontata": true,
           "giornateSqualifica": 1,
-          "giornateScontate": 2,
+          "giornateScontate": 3,
           "giornateResidue": 0
         }
       ],
       "customTags": [],
-      "refereeNotes": "[Giudice Sportivo CU n. 63]: SQUALIFICA PER UNA GARA EFFETTIVA - Motivo: Espulsione dal campo da parte del Direttore di Gara durante la partita",
-      "updatedAt": "2026-12-02T10:32:28.528Z",
-      "disciplinaryDetails": {
-        "tipo": "SQUALIFICA",
-        "sanzione": "SQUALIFICA PER UNA GARA EFFETTIVA",
-        "motivo": "Espulsione dal campo da parte del Direttore di Gara durante la partita",
-        "comunicato": "CU n. 63",
-        "competizione": "CAMPIONATO ECCELLENZA",
-        "urlComunicato": "https://figccrer.it/files/announcements/2026/7873/cu63.pdf",
-        "scontata": false,
-        "giornateSqualifica": 1,
-        "giornateScontate": 0,
-        "giornateResidue": 1
-      }
+      "refereeNotes": "[Giudice Sportivo CU n. 63 - Scontata]: SQUALIFICA PER UNA GARA EFFETTIVA - Motivo: Espulsione dal campo da parte del Direttore di Gara durante la partita",
+      "updatedAt": "2026-12-02T10:32:28.528Z"
     },
     {
       "id": "8349400",
@@ -22279,25 +22327,13 @@
           "urlComunicato": "https://figccrer.it/files/announcements/2026/7873/cu63.pdf",
           "scontata": true,
           "giornateSqualifica": 1,
-          "giornateScontate": 2,
+          "giornateScontate": 3,
           "giornateResidue": 0
         }
       ],
       "customTags": [],
-      "refereeNotes": "[Giudice Sportivo CU n. 63]: SQUALIFICA PER UNA GARA EFFETTIVA - Motivo: Espulsione dal campo da parte del Direttore di Gara durante la partita",
-      "updatedAt": "2026-12-02T10:32:28.528Z",
-      "disciplinaryDetails": {
-        "tipo": "SQUALIFICA",
-        "sanzione": "SQUALIFICA PER UNA GARA EFFETTIVA",
-        "motivo": "Espulsione dal campo da parte del Direttore di Gara durante la partita",
-        "comunicato": "CU n. 63",
-        "competizione": "CAMPIONATO ECCELLENZA",
-        "urlComunicato": "https://figccrer.it/files/announcements/2026/7873/cu63.pdf",
-        "scontata": false,
-        "giornateSqualifica": 1,
-        "giornateScontate": 0,
-        "giornateResidue": 1
-      }
+      "refereeNotes": "[Giudice Sportivo CU n. 63 - Scontata]: SQUALIFICA PER UNA GARA EFFETTIVA - Motivo: Espulsione dal campo da parte del Direttore di Gara durante la partita",
+      "updatedAt": "2026-12-02T10:32:28.528Z"
     },
     {
       "id": "8935252",
@@ -23067,25 +23103,13 @@
           "urlComunicato": "https://figccrer.it/files/announcements/2026/7873/cu63.pdf",
           "scontata": true,
           "giornateSqualifica": 1,
-          "giornateScontate": 2,
+          "giornateScontate": 3,
           "giornateResidue": 0
         }
       ],
       "customTags": [],
-      "refereeNotes": "[Giudice Sportivo CU n. 63]: SQUALIFICA PER UNA GARA EFFETTIVA - Motivo: Espulsione dal campo da parte del Direttore di Gara durante la partita",
-      "updatedAt": "2026-12-02T10:32:28.528Z",
-      "disciplinaryDetails": {
-        "tipo": "SQUALIFICA",
-        "sanzione": "SQUALIFICA PER UNA GARA EFFETTIVA",
-        "motivo": "Espulsione dal campo da parte del Direttore di Gara durante la partita",
-        "comunicato": "CU n. 63",
-        "competizione": "CAMPIONATO ECCELLENZA",
-        "urlComunicato": "https://figccrer.it/files/announcements/2026/7873/cu63.pdf",
-        "scontata": false,
-        "giornateSqualifica": 1,
-        "giornateScontate": 0,
-        "giornateResidue": 1
-      }
+      "refereeNotes": "[Giudice Sportivo CU n. 63 - Scontata]: SQUALIFICA PER UNA GARA EFFETTIVA - Motivo: Espulsione dal campo da parte del Direttore di Gara durante la partita",
+      "updatedAt": "2026-12-02T10:32:28.528Z"
     },
     {
       "id": "8899074",
@@ -23180,8 +23204,20 @@
       "redCards": 1,
       "disciplinaryStatus": "SQUALIFICATO",
       "customTags": [],
-      "refereeNotes": "",
-      "updatedAt": "2026-12-02T10:32:28.528Z"
+      "refereeNotes": "[Giudice Sportivo CU n. 70]: SQUALIFICA PER UNA GARA EFFETTIVA - Motivo: Espulsione dal campo da parte del Direttore di Gara durante la partita",
+      "updatedAt": "2026-12-02T10:32:28.528Z",
+      "disciplinaryDetails": {
+        "tipo": "SQUALIFICA",
+        "sanzione": "SQUALIFICA PER UNA GARA EFFETTIVA",
+        "motivo": "Espulsione dal campo da parte del Direttore di Gara durante la partita",
+        "comunicato": "CU n. 70",
+        "competizione": "CAMPIONATO ECCELLENZA",
+        "urlComunicato": "https://figccrer.it/files/announcements/2026/7934/cu70.pdf",
+        "scontata": false,
+        "giornateSqualifica": 1,
+        "giornateScontate": 0,
+        "giornateResidue": 1
+      }
     },
     {
       "id": "8232787",
@@ -23200,8 +23236,20 @@
       "redCards": 1,
       "disciplinaryStatus": "SQUALIFICATO",
       "customTags": [],
-      "refereeNotes": "",
-      "updatedAt": "2026-12-02T10:32:28.528Z"
+      "refereeNotes": "[Giudice Sportivo CU n. 70]: SQUALIFICA PER UNA GARA EFFETTIVA - Motivo: Espulsione dal campo da parte del Direttore di Gara durante la partita",
+      "updatedAt": "2026-12-02T10:32:28.528Z",
+      "disciplinaryDetails": {
+        "tipo": "SQUALIFICA",
+        "sanzione": "SQUALIFICA PER UNA GARA EFFETTIVA",
+        "motivo": "Espulsione dal campo da parte del Direttore di Gara durante la partita",
+        "comunicato": "CU n. 70",
+        "competizione": "CAMPIONATO ECCELLENZA",
+        "urlComunicato": "https://figccrer.it/files/announcements/2026/7934/cu70.pdf",
+        "scontata": false,
+        "giornateSqualifica": 1,
+        "giornateScontate": 0,
+        "giornateResidue": 1
+      }
     },
     {
       "id": "8240790",
@@ -23260,22 +23308,24 @@
       "appearances": 6,
       "yellowCards": 1,
       "redCards": 1,
-      "disciplinaryStatus": "SQUALIFICATO",
+      "disciplinaryStatus": "REGOLARE",
       "customTags": [],
-      "refereeNotes": "[Giudice Sportivo CU n. 63]: SQUALIFICA PER UNA GARA EFFETTIVA - Motivo: Espulsione dal campo da parte del Direttore di Gara durante la partita",
+      "refereeNotes": "[Giudice Sportivo CU n. 63 - Scontata]: SQUALIFICA PER UNA GARA EFFETTIVA - Motivo: Espulsione dal campo da parte del Direttore di Gara durante la partita",
       "updatedAt": "2026-12-02T10:32:28.528Z",
-      "disciplinaryDetails": {
-        "tipo": "SQUALIFICA",
-        "sanzione": "SQUALIFICA PER UNA GARA EFFETTIVA",
-        "motivo": "Espulsione dal campo da parte del Direttore di Gara durante la partita",
-        "comunicato": "CU n. 63",
-        "competizione": "CAMPIONATO ECCELLENZA",
-        "urlComunicato": "https://figccrer.it/files/announcements/2026/7873/cu63.pdf",
-        "scontata": false,
-        "giornateSqualifica": 1,
-        "giornateScontate": 0,
-        "giornateResidue": 1
-      }
+      "pastSanctions": [
+        {
+          "tipo": "SQUALIFICA",
+          "sanzione": "SQUALIFICA PER UNA GARA EFFETTIVA",
+          "motivo": "Espulsione dal campo da parte del Direttore di Gara durante la partita",
+          "comunicato": "CU n. 63",
+          "competizione": "CAMPIONATO ECCELLENZA",
+          "urlComunicato": "https://figccrer.it/files/announcements/2026/7873/cu63.pdf",
+          "scontata": true,
+          "giornateSqualifica": 1,
+          "giornateScontate": 3,
+          "giornateResidue": 0
+        }
+      ]
     },
     {
       "id": "8090293",
@@ -23292,22 +23342,24 @@
       "appearances": 5,
       "yellowCards": 0,
       "redCards": 1,
-      "disciplinaryStatus": "SQUALIFICATO",
+      "disciplinaryStatus": "REGOLARE",
       "customTags": [],
-      "refereeNotes": "[Giudice Sportivo CU n. 63]: SQUALIFICA PER UNA GARA EFFETTIVA - Motivo: Espulsione dal campo da parte del Direttore di Gara durante la partita",
+      "refereeNotes": "[Giudice Sportivo CU n. 63 - Scontata]: SQUALIFICA PER UNA GARA EFFETTIVA - Motivo: Espulsione dal campo da parte del Direttore di Gara durante la partita",
       "updatedAt": "2026-12-02T10:32:28.528Z",
-      "disciplinaryDetails": {
-        "tipo": "SQUALIFICA",
-        "sanzione": "SQUALIFICA PER UNA GARA EFFETTIVA",
-        "motivo": "Espulsione dal campo da parte del Direttore di Gara durante la partita",
-        "comunicato": "CU n. 63",
-        "competizione": "CAMPIONATO ECCELLENZA",
-        "urlComunicato": "https://figccrer.it/files/announcements/2026/7873/cu63.pdf",
-        "scontata": false,
-        "giornateSqualifica": 1,
-        "giornateScontate": 0,
-        "giornateResidue": 1
-      }
+      "pastSanctions": [
+        {
+          "tipo": "SQUALIFICA",
+          "sanzione": "SQUALIFICA PER UNA GARA EFFETTIVA",
+          "motivo": "Espulsione dal campo da parte del Direttore di Gara durante la partita",
+          "comunicato": "CU n. 63",
+          "competizione": "CAMPIONATO ECCELLENZA",
+          "urlComunicato": "https://figccrer.it/files/announcements/2026/7873/cu63.pdf",
+          "scontata": true,
+          "giornateSqualifica": 1,
+          "giornateScontate": 3,
+          "giornateResidue": 0
+        }
+      ]
     },
     {
       "id": "8043934",
