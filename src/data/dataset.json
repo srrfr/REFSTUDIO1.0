@@ -1352,7 +1352,17 @@
         "goalDifference": 19
       },
       "updatedAt": "2026-12-11T02:13:47.648Z",
-      "staffSanctions": []
+      "staffSanctions": [
+        {
+          "nome": "ANTONIOLI MAURO ROBERTO",
+          "ruolo": "Allenatori",
+          "sanzione": "SQUALIFICA FINO AL 25/12/2026",
+          "motivo": "Per gravi proteste nei confronti dell'Arbitro",
+          "comunicato": "CU n. 79",
+          "competizione": "COPPA ITALIA ECCELLENZA",
+          "urlComunicato": "https://figccrer.it/files/announcements/2026/8002/cu79.pdf"
+        }
+      ]
     }
   ],
   "players": [
@@ -9681,11 +9691,22 @@
       "appearances": 14,
       "yellowCards": 2,
       "redCards": 0,
-      "disciplinaryStatus": "REGOLARE",
-      "pastSanctions": [],
+      "disciplinaryStatus": "SQUALIFICATO",
       "customTags": [],
-      "refereeNotes": "",
-      "updatedAt": "2026-12-11T02:13:47.649Z"
+      "refereeNotes": "[Giudice Sportivo CU n. 79]: SQUALIFICA PER UNA GARA EFFETTIVA PER RECIDIVITA' IN AMMONIZIONE (II INFR) - Motivo: Recidività in ammonizione per cumulo di cartellini gialli in campionato (V infrazione)",
+      "updatedAt": "2026-12-11T02:13:47.649Z",
+      "disciplinaryDetails": {
+        "tipo": "SQUALIFICA",
+        "sanzione": "SQUALIFICA PER UNA GARA EFFETTIVA PER RECIDIVITA' IN AMMONIZIONE (II INFR)",
+        "motivo": "Recidività in ammonizione per cumulo di cartellini gialli in campionato (V infrazione)",
+        "comunicato": "CU n. 79",
+        "competizione": "COPPA ITALIA ECCELLENZA",
+        "urlComunicato": "https://figccrer.it/files/announcements/2026/8002/cu79.pdf",
+        "scontata": false,
+        "giornateSqualifica": 1,
+        "giornateScontate": 0,
+        "giornateResidue": 1
+      }
     },
     {
       "id": "7144783",
@@ -13287,11 +13308,22 @@
       "appearances": 16,
       "yellowCards": 1,
       "redCards": 0,
-      "disciplinaryStatus": "REGOLARE",
-      "pastSanctions": [],
+      "disciplinaryStatus": "SQUALIFICATO",
       "customTags": [],
-      "refereeNotes": "",
-      "updatedAt": "2026-12-11T02:13:47.650Z"
+      "refereeNotes": "[Giudice Sportivo CU n. 79]: SQUALIFICA PER UNA GARA EFFETTIVA PER RECIDIVITA' IN AMMONIZIONE (II INFR) - Motivo: Recidività in ammonizione per cumulo di cartellini gialli in campionato (V infrazione)",
+      "updatedAt": "2026-12-11T02:13:47.650Z",
+      "disciplinaryDetails": {
+        "tipo": "SQUALIFICA",
+        "sanzione": "SQUALIFICA PER UNA GARA EFFETTIVA PER RECIDIVITA' IN AMMONIZIONE (II INFR)",
+        "motivo": "Recidività in ammonizione per cumulo di cartellini gialli in campionato (V infrazione)",
+        "comunicato": "CU n. 79",
+        "competizione": "COPPA ITALIA ECCELLENZA",
+        "urlComunicato": "https://figccrer.it/files/announcements/2026/8002/cu79.pdf",
+        "scontata": false,
+        "giornateSqualifica": 1,
+        "giornateScontate": 0,
+        "giornateResidue": 1
+      }
     },
     {
       "id": "8543749",
@@ -17738,7 +17770,7 @@
       "appearances": 13,
       "yellowCards": 2,
       "redCards": 0,
-      "disciplinaryStatus": "REGOLARE",
+      "disciplinaryStatus": "SQUALIFICATO",
       "pastSanctions": [
         {
           "tipo": "SQUALIFICA",
@@ -17754,8 +17786,20 @@
         }
       ],
       "customTags": [],
-      "refereeNotes": "[Giudice Sportivo CU n. 38 - Scontata]: SQUALIFICA PER UNA GARA EFFETTIVA - Motivo: Espulsione dal campo da parte del Direttore di Gara durante la partita",
-      "updatedAt": "2026-12-11T02:13:47.650Z"
+      "refereeNotes": "[Giudice Sportivo CU n. 38 - Scontata]: SQUALIFICA PER UNA GARA EFFETTIVA - Motivo: Espulsione dal campo da parte del Direttore di Gara durante la partita | [Giudice Sportivo CU n. 79]: SQUALIFICA PER UNA GARA EFFETTIVA PER RECIDIVITA' IN AMMONIZIONE (II INFR) - Motivo: Recidività in ammonizione per cumulo di cartellini gialli in campionato (V infrazione)",
+      "updatedAt": "2026-12-11T02:13:47.650Z",
+      "disciplinaryDetails": {
+        "tipo": "SQUALIFICA",
+        "sanzione": "SQUALIFICA PER UNA GARA EFFETTIVA PER RECIDIVITA' IN AMMONIZIONE (II INFR)",
+        "motivo": "Recidività in ammonizione per cumulo di cartellini gialli in campionato (V infrazione)",
+        "comunicato": "CU n. 79",
+        "competizione": "COPPA ITALIA ECCELLENZA",
+        "urlComunicato": "https://figccrer.it/files/announcements/2026/8002/cu79.pdf",
+        "scontata": false,
+        "giornateSqualifica": 1,
+        "giornateScontate": 0,
+        "giornateResidue": 1
+      }
     },
     {
       "id": "8424180",
@@ -18080,11 +18124,22 @@
       "appearances": 15,
       "yellowCards": 0,
       "redCards": 1,
-      "disciplinaryStatus": "REGOLARE",
-      "pastSanctions": [],
+      "disciplinaryStatus": "SQUALIFICATO",
       "customTags": [],
-      "refereeNotes": "",
-      "updatedAt": "2026-12-11T02:13:47.650Z"
+      "refereeNotes": "[Giudice Sportivo CU n. 79]: SQUALIFICA PER DUE GARE EFFETTIVE - Motivo: A fine gara contestava alcune decisioni tecniche dell'arbitro con frasi irrispettose.",
+      "updatedAt": "2026-12-11T02:13:47.650Z",
+      "disciplinaryDetails": {
+        "tipo": "SQUALIFICA",
+        "sanzione": "SQUALIFICA PER DUE GARE EFFETTIVE",
+        "motivo": "A fine gara contestava alcune decisioni tecniche dell'arbitro con frasi irrispettose.",
+        "comunicato": "CU n. 79",
+        "competizione": "COPPA ITALIA ECCELLENZA",
+        "urlComunicato": "https://figccrer.it/files/announcements/2026/8002/cu79.pdf",
+        "scontata": false,
+        "giornateSqualifica": 2,
+        "giornateScontate": 0,
+        "giornateResidue": 2
+      }
     },
     {
       "id": "7529214",
